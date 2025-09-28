@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8F5E9"
+    android:padding="16dp"
+    android:orientation="vertical"
+    >
+
+    <!-- LinearLayout chứa tất cả các thành phần để căn giữa màn hình -->
+    <LinearLayout
+        android:id="@+id/centerContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Text chúc mừng -->
+        <TextView
+            android:id="@+id/txvCongratulations"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chúc mừng bạn đã hoàn thành tất cả các bàn!"
+            android:gravity="center"
+            android:textSize="24sp"
+            android:textColor="#4CAF50"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Text hiển thị số tiền đạt được -->
+        <TextView
+            android:id="@+id/txtMoneyEarned"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Số tiền bạn đạt được: 0 $"
+            android:textSize="20sp"
+            android:textColor="#FF5722"
+            android:layout_marginBottom="32dp" />
+
+        <!-- LinearLayout chứa các nút -->
+        <LinearLayout
+            android:id="@+id/buttonContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <!-- Nút chơi lại từ bàn 1 -->
+            <Button
+                android:id="@+id/btnReplayFromStart"
+                android:layout_width="150dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="8dp"
+                android:text="Chơi lại"
+                android:backgroundTint="#4CAF50"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="20dp" />
+
+            <!-- Nút trở về màn hình chính -->
+            <Button
+                android:id="@+id/btnReturnToHome"
+                android:layout_width="150dp"
+                android:layout_height="60dp"
+                android:text="Back"
+                android:backgroundTint="#FF5722"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="20dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Text thông báo chờ phát triển câu đố mới -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginBottom="2dp">
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtWaitForMore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="-175dp"
+        android:gravity="center"
+        android:text="Xin hãy chờ đợi nhà phát hành phát triển thêm các câu đố mới"
+        android:textColor="#757575"
+        android:textSize="16sp" />
+</RelativeLayout>
